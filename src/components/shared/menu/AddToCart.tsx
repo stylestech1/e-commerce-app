@@ -38,7 +38,7 @@ const extras = [
   {
     id: crypto.randomUUID(),
     name: "Cheese",
-    price: 0,
+    price: 2,
   },
   {
     id: crypto.randomUUID(),
@@ -59,7 +59,7 @@ const AddToCart = ({ item }: { item: TBestSeller }) => {
           <Button
             type="button"
             size={"lg"}
-            className="mt-4 text-white rounded-full px-8! cursor-pointer"
+            className="w-full mt-4 text-white rounded-full px-8! cursor-pointer"
           >
             <span className="capitalize">Add to card</span>
           </Button>
@@ -90,10 +90,7 @@ const AddToCart = ({ item }: { item: TBestSeller }) => {
             </div>
           </div>
           <DialogFooter>
-            <DialogClose asChild>
-              <Button variant="outline">Cancel</Button>
-            </DialogClose>
-            <Button type="submit">Save changes</Button>
+            <Button type="submit" className="w-full py-2 cursor-pointer">Add To Cart</Button>
           </DialogFooter>
         </DialogContent>
       </form>

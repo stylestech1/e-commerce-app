@@ -5,7 +5,7 @@ import AddToCart from "./AddToCart";
 
 const MenuItem = ({ item }: { item: TBestSeller }) => {
   return (
-    <li>
+    <li className="border border-border rounded-lg p-5">
       <div className="relative w-48 h-48 mx-auto">
         <Image
           src={item.image}

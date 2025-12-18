@@ -12,15 +12,21 @@ export function Extras({
   item: TBestSeller;
 }) {
   return (
-    <div className="flex flex-col gap-6">
-      <div className="flex items-center gap-3">
-        <Checkbox id="terms" />
-        <Label htmlFor="terms">Accept terms and conditions</Label>
-      </div>
-      <div className="flex items-start gap-3">
-        <Checkbox id="terms-2" defaultChecked />
-        <Label htmlFor="terms-2">Accept terms and conditions</Label>
-      </div>
+    <div className="flex flex-col gap-2">
+      {extras.map((ex) => (
+        <div
+          key={ex.id}
+          className="flex items-center space-x-2 border border-gray-100 rounded-md p-4"
+        >
+          <Checkbox id={ex.id} />
+          <Label
+            htmlFor={ex.id}
+            className="text-sm text-accent font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+          >
+            {ex.name}
+          </Label>
+        </div>
+      ))}
     </div>
   );
 }
